@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EyeStore" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/eyestore_sage</item>
+        <item name="colorOnPrimary">@color/eyestore_surface</item>
+        <item name="android:windowBackground">@color/eyestore_ivory</item>
+        <item name="colorSurface">@color/eyestore_surface</item>
+        <item name="colorOutline">@color/eyestore_border</item>
+        <item name="android:statusBarColor">@color/eyestore_ivory</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

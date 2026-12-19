@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/eyestore_ivory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_seller_detail_back"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Quay lại bảng điều khiển" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/eyestore_obsidian"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progress_seller_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/eyestore_danger"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_obsidian" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_payment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_sage"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layout_seller_bank_qr_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_confirm_bank_transfer"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Xác nhận đã nhận chuyển khoản VietQR" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_seller_view_qr"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="6dp"
+                android:text="Xem mã VietQR &amp; đối chiếu nội dung CK" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_seller_detail_items"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_obsidian" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_shipping"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_obsidian" />
+
+        <TextView
+            android:id="@+id/txt_seller_detail_timeline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_muted" />
+
+        <LinearLayout
+            android:id="@+id/layout_seller_detail_approval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_detail_approve"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="Duyệt đơn" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_detail_reject"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Từ chối đơn" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_detail_advance"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="Chuyển trạng thái giao hàng"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

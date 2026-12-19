@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/eyestore_ivory"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trợ lý tư vấn kính AI"
+        android:textColor="@color/eyestore_obsidian"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt_consult_reply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_eyestore_card"
+        android:padding="12dp"
+        android:text="Hãy nhập nhu cầu của bạn, ví dụ: 'Tôi bị cận -2.5 độ, hay dùng máy tính, thích gọng Titanium dưới 1.5 triệu'."
+        android:textColor="@color/eyestore_obsidian" />
+
+    <TextView
+        android:id="@+id/txt_consult_disclaimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/eyestore_muted"
+        android:textSize="11sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_consult_recommendations"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/edt_consult_query"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_eyestore_card"
+            android:hint="Nhập câu hỏi tư vấn..."
+            android:paddingHorizontal="12dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_send_consult"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:text="Gửi" />
+    </LinearLayout>
+</LinearLayout>

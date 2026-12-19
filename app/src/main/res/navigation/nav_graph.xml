@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.eyestore.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/productListFragment"
+        android:name="com.eyestore.ui.product.ProductListFragment"
+        android:label="@string/nav_catalog" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.eyestore.ui.product.FavoritesFragment"
+        android:label="@string/nav_favorites" />
+
+    <fragment
+        android:id="@+id/consultationFragment"
+        android:name="com.eyestore.ui.consultation.ConsultationFragment"
+        android:label="@string/nav_consult" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.eyestore.ui.cart.CartFragment"
+        android:label="@string/nav_cart" />
+
+    <fragment
+        android:id="@+id/orderHistoryFragment"
+        android:name="com.eyestore.ui.orders.OrderHistoryFragment"
+        android:label="@string/nav_orders" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.eyestore.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile" />
+</navigation>

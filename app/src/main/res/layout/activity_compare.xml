@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/eyestore_ivory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btn_compare_back"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Quay lại" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="So sánh kính (tối đa 3)"
+                android:textColor="@color/eyestore_obsidian"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/btn_compare_clear"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Xóa hết" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_compare_notice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/eyestore_bg_soft_amber"
+            android:padding="10dp"
+            android:textColor="@color/eyestore_amber"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/txt_compare_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="Chưa có sản phẩm để so sánh.\nNhấn nút + SS trên sản phẩm để chọn tối đa 3 mẫu kính."
+            android:textColor="@color/eyestore_muted"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layout_compare_headers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/card_compare_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_eyestore_card"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:visibility="gone">
+                <ImageView
+                    android:id="@+id/img_compare_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="84dp"
+                    android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/txt_compare_name_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="@color/eyestore_obsidian"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <Button
+                    android:id="@+id/btn_remove_compare_1"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="34dp"
+                    android:text="Bỏ chọn"
+                    android:textColor="@color/eyestore_danger"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_compare_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_eyestore_card"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:visibility="gone">
+                <ImageView
+                    android:id="@+id/img_compare_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="84dp"
+                    android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/txt_compare_name_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="@color/eyestore_obsidian"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <Button
+                    android:id="@+id/btn_remove_compare_2"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="34dp"
+                    android:text="Bỏ chọn"
+                    android:textColor="@color/eyestore_danger"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_compare_3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_eyestore_card"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:visibility="gone">
+                <ImageView
+                    android:id="@+id/img_compare_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="84dp"
+                    android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/txt_compare_name_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="@color/eyestore_obsidian"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <Button
+                    android:id="@+id/btn_remove_compare_3"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="34dp"
+                    android:text="Bỏ chọn"
+                    android:textColor="@color/eyestore_danger"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/container_compare_rows"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

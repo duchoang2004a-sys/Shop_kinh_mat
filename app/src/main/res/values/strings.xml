@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EyeStore</string>
+    <string name="tagline">Optical Atelier &amp; Precision Eyewear</string>
+    <string name="guest_prompt_message">Vui lòng đăng nhập hoặc đăng ký để tiếp tục mua hàng và thanh toán.</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_catalog">Khám phá</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_consult">Tư vấn AI</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="nav_profile">Tài khoản</string>
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_products">Sản phẩm</string>
+    <string name="nav_inventory">Kho hàng</string>
+    <string name="nav_users">Tài khoản</string>
+    <string name="nav_more">Mở rộng</string>
+    <string name="action_login">Đăng nhập</string>
+    <string name="action_register">Đăng ký</string>
+    <string name="action_continue_guest">Xem với tư cách Khách</string>
+    <string name="action_buy_now">Mua ngay</string>
+    <string name="action_add_to_cart">Thêm vào giỏ</string>
+    <string name="action_checkout">Thanh toán</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_filter">Lọc &amp; Sắp xếp</string>
+    <string name="action_categories">Danh mục</string>
+    <string name="action_compare">So sánh</string>
+    <string name="action_select_map">Chọn trên bản đồ</string>
+    <string name="offline_banner">Chế độ ngoại tuyến: đang hiển thị dữ liệu lưu tạm</string>
+</resources>

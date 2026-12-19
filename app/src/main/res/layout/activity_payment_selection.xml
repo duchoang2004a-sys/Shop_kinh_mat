@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/eyestore_ivory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btn_back_order_detail"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Chi tiết đơn" />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+            <Button
+                android:id="@+id/btn_payment_home"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trang chủ" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_payment_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thanh toán đơn hàng"
+            android:textColor="@color/eyestore_obsidian"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_payment_order_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="14dp"
+            android:textColor="@color/eyestore_obsidian" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Chọn phương thức thanh toán"
+            android:textColor="@color/eyestore_obsidian"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radio_payment_provider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+            <RadioButton
+                android:id="@+id/rb_pay_bank_qr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chuyển khoản QR Ngân hàng (VietQR EMVCo)" />
+            <RadioButton
+                android:id="@+id/rb_pay_visa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thẻ Visa / Mastercard (Sandbox)" />
+            <RadioButton
+                android:id="@+id/rb_pay_gpay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Google Pay (Sandbox Test)" />
+            <RadioButton
+                android:id="@+id/rb_pay_cod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thanh toán khi nhận hàng (COD)" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/txt_payment_disclaimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Lưu ý: Visa Sandbox và Google Pay Test chạy trên môi trường kiểm thử nội bộ."
+            android:textColor="@color/eyestore_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_payment_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_eyestore_card"
+            android:lineSpacingExtra="4dp"
+            android:padding="12dp"
+            android:textColor="@color/eyestore_sage"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progress_payment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layout_pay_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pay_success"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Xác nhận thanh toán ngay" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pay_pending"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Mô phỏng giao dịch Pending" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pay_cancel"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Hủy Google Pay Sheet (Cancel)"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pay_fail"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Mô phỏng thanh toán thất bại" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_pending_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_open_pending_qr"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Mở lại mã VietQR để chuyển khoản"
+                android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reconcile_payment"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:text="Kiểm tra lại trạng thái (Đối soát)" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_failed_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_retry_payment"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Thử thanh toán lại" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_switch_method"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Đổi phương thức thanh toán" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_paid_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_view_paid_order"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Xem chi tiết đơn hàng" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_paid_go_home"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Trở về trang chủ" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

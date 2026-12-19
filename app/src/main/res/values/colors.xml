@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eyestore_obsidian">#141414</color>
+    <color name="eyestore_ivory">#F9F8F6</color>
+    <color name="eyestore_surface">#FFFFFF</color>
+    <color name="eyestore_surface_alt">#F2EFEA</color>
+    <color name="eyestore_sage">#2D4F44</color>
+    <color name="eyestore_sage_light">#467566</color>
+    <color name="eyestore_amber">#B45309</color>
+    <color name="eyestore_amber_soft">#FEF3C7</color>
+    <color name="eyestore_border">#E5E2DC</color>
+    <color name="eyestore_muted">#6B7280</color>
+    <color name="eyestore_danger">#B91C1C</color>
+    <color name="eyestore_success">#15803D</color>
+    <color name="eyestore_info">#1D4ED8</color>
+    <color name="eyestore_purple">#6D28D9</color>
+
+    <!-- Calm semantic soft backgrounds -->
+    <color name="eyestore_bg_soft_green">#DCFCE7</color>
+    <color name="eyestore_bg_soft_amber">#FEF3C7</color>
+    <color name="eyestore_bg_soft_red">#FEE2E2</color>
+    <color name="eyestore_bg_soft_blue">#DBEAFE</color>
+    <color name="eyestore_bg_soft_purple">#EDE9FE</color>
+    <color name="eyestore_bg_soft_sage">#E6F0EC</color>
+
+    <!-- Chart palette -->
+    <color name="eyestore_chart_sage">#2D6A5B</color>
+    <color name="eyestore_chart_amber">#D97706</color>
+    <color name="eyestore_chart_blue">#2563EB</color>
+    <color name="eyestore_chart_coral">#DC2626</color>
+    <color name="eyestore_chart_purple">#7C3AED</color>
+    <color name="eyestore_chart_teal">#0D9488</color>
+    <color name="eyestore_chart_slate">#64748B</color>
+    <color name="eyestore_chart_grid">#ECE8E1</color>
+</resources>

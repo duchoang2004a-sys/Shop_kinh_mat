@@ -1,0 +1,10 @@
+com\eyestore\order\OrderStateMachineTest.class
+com\eyestore\payment\VietQrAndPaymentFlowIntegrationTest.class
+com\eyestore\product\ProductAndClassificationIntegrationTest.class
+com\eyestore\consultation\ConsultationEngineTest.class
+com\eyestore\auth\RbacSecurityIntegrationTest.class
+com\eyestore\payment\PaymentWebhookSecurityTest.class
+com\eyestore\upgrade\UpgradeFeaturesIntegrationTest.class
+com\eyestore\order\OrderPaymentFlowIntegrationTest.class
+com\eyestore\shipping\VietnamAddressAndShippingIntegrationTest.class
+com\eyestore\inventory\InventoryConcurrencyIntegrationTest.class

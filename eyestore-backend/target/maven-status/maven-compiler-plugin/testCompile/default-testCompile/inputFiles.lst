@@ -1,0 +1,10 @@
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\auth\RbacSecurityIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\consultation\ConsultationEngineTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\inventory\InventoryConcurrencyIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\order\OrderPaymentFlowIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\order\OrderStateMachineTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\payment\PaymentWebhookSecurityTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\payment\VietQrAndPaymentFlowIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\product\ProductAndClassificationIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\shipping\VietnamAddressAndShippingIntegrationTest.java
+C:\Btl\Android\EyeStore\eyestore-backend\src\test\java\com\eyestore\upgrade\UpgradeFeaturesIntegrationTest.java
